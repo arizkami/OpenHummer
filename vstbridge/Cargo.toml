@@ -1,0 +1,12 @@
+[package]
+name = "vstbridge"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "vstbridge"
+crate-type = ["cdylib"]
+
+[dependencies]
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug" }
+crossbeam-channel = "0.5"

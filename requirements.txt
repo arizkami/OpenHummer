@@ -1,0 +1,6 @@
+numpy>=1.24
+noisereduce>=3.0
+sounddevice>=0.4.6
+mido>=1.3.0
+python-rtmidi>=1.5.8
+PySide6>=6.5
